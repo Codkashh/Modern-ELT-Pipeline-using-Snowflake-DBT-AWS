@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏠 Airbnb End-to-End Data Engineering Project
 
 ## 📋 Overview
@@ -362,4 +361,3 @@ This project is part of a data engineering portfolio demonstration.
 - [ ] Add more comprehensive testing suite
 =======
 # Modern-ELT-Pipeline-using-Snowflake-DBT-AWS
->>>>>>> fdbca1457e6d87da1aec4ec7894c58320e11a036
